@@ -1,0 +1,382 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|c:\\users\\lenovo\\desktop\\restaurantotomasyon\\frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmlock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmlock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmmusteriara.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmmusteriara.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmrezervarsyon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmrezervarsyon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\satisraporlariform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:satisraporlariform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmraporlar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmraporlar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmpaketsiparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmpaketsiparis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmmutfak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmmutfak.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmmusteriguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmmusteriguncelle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmmasalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmmasalar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|c:\\users\\lenovo\\desktop\\restaurantotomasyon\\build_err2.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:build_err2.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|c:\\users\\lenovo\\desktop\\restaurantotomasyon\\frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmgiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|c:\\users\\lenovo\\desktop\\restaurantotomasyon\\frmlock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmlock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|c:\\users\\lenovo\\desktop\\restaurantotomasyon\\frmmusteriguncelle.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:frmmusteriguncelle.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|c:\\users\\lenovo\\desktop\\restaurantotomasyon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|c:\\users\\lenovo\\desktop\\restaurantotomasyon\\satisraporlariform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:satisraporlariform.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|c:\\users\\lenovo\\desktop\\restaurantotomasyon\\raporform_backup.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:raporform_backup.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|c:\\users\\lenovo\\desktop\\restaurantotomasyon\\mutfakform_backup.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:mutfakform_backup.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|c:\\users\\lenovo\\desktop\\restaurantotomasyon\\build_output.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:build_output.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|c:\\users\\lenovo\\desktop\\restaurantotomasyon\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|c:\\users\\lenovo\\desktop\\restaurantotomasyon\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0BB7DF1C-1F40-2041-39A0-8C311289722F}|RestaurantOtomasyon.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmRezervarsyon.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmRezervarsyon.cs",
+              "RelativeDocumentMoniker": "frmRezervarsyon.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmRezervarsyon.cs [Tasar\u0131m]",
+              "RelativeToolTip": "frmRezervarsyon.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:26:03.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SatisRaporlariForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\SatisRaporlariForm.cs",
+              "RelativeDocumentMoniker": "SatisRaporlariForm.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\SatisRaporlariForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "SatisRaporlariForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T20:02:19.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmMutfak.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmMutfak.cs",
+              "RelativeDocumentMoniker": "frmMutfak.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmMutfak.cs [Tasar\u0131m]",
+              "RelativeToolTip": "frmMutfak.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T16:55:44.952Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmMusteriAra.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmMusteriAra.cs",
+              "RelativeDocumentMoniker": "frmMusteriAra.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmMusteriAra.cs [Tasar\u0131m]",
+              "RelativeToolTip": "frmMusteriAra.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:50:10.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmLock.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmLock.cs",
+              "RelativeDocumentMoniker": "frmLock.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmLock.cs [Tasar\u0131m]",
+              "RelativeToolTip": "frmLock.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:50:09.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmGiris.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmGiris.cs",
+              "RelativeDocumentMoniker": "frmGiris.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmGiris.cs [Tasar\u0131m]",
+              "RelativeToolTip": "frmGiris.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:49:00.865Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmSettings.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmSettings.cs",
+              "RelativeDocumentMoniker": "frmSettings.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmSettings.cs [Tasar\u0131m]",
+              "RelativeToolTip": "frmSettings.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T17:23:15.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmRaporlar.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmRaporlar.cs",
+              "RelativeDocumentMoniker": "frmRaporlar.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmRaporlar.cs [Tasar\u0131m]",
+              "RelativeToolTip": "frmRaporlar.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T18:24:02.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmPaketSiparis.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmPaketSiparis.cs",
+              "RelativeDocumentMoniker": "frmPaketSiparis.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmPaketSiparis.cs [Tasar\u0131m]",
+              "RelativeToolTip": "frmPaketSiparis.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:50:07.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmMusteriGuncelle.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmMusteriGuncelle.cs",
+              "RelativeDocumentMoniker": "frmMusteriGuncelle.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmMusteriGuncelle.cs [Tasar\u0131m]",
+              "RelativeToolTip": "frmMusteriGuncelle.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T15:16:58.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmMenu.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmMenu.cs",
+              "RelativeDocumentMoniker": "frmMenu.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmMenu.cs [Tasar\u0131m]",
+              "RelativeToolTip": "frmMenu.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T14:50:11.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmMasalar.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmMasalar.cs",
+              "RelativeDocumentMoniker": "frmMasalar.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmMasalar.cs [Tasar\u0131m]",
+              "RelativeToolTip": "frmMasalar.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-19T18:28:53.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "build_err2.txt",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\build_err2.txt",
+              "RelativeDocumentMoniker": "build_err2.txt",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\build_err2.txt",
+              "RelativeToolTip": "build_err2.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-24T15:29:01.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmGiris.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmGiris.cs",
+              "RelativeDocumentMoniker": "frmGiris.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmGiris.cs",
+              "RelativeToolTip": "frmGiris.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:56:32.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmLock.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmLock.cs",
+              "RelativeDocumentMoniker": "frmLock.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmLock.cs",
+              "RelativeToolTip": "frmLock.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:56:44.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "frmMusteriGuncelle.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmMusteriGuncelle.Designer.cs",
+              "RelativeDocumentMoniker": "frmMusteriGuncelle.Designer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\frmMusteriGuncelle.Designer.cs",
+              "RelativeToolTip": "frmMusteriGuncelle.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:53:29.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwBUAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-20T18:16:55.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "SatisRaporlariForm.resx",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\SatisRaporlariForm.resx",
+              "RelativeDocumentMoniker": "SatisRaporlariForm.resx",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\SatisRaporlariForm.resx",
+              "RelativeToolTip": "SatisRaporlariForm.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-19T21:11:16.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "RaporForm_backup.resx",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\RaporForm_backup.resx",
+              "RelativeDocumentMoniker": "RaporForm_backup.resx",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\RaporForm_backup.resx",
+              "RelativeToolTip": "RaporForm_backup.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-19T18:25:40.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MutfakForm_backup.resx",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\MutfakForm_backup.resx",
+              "RelativeDocumentMoniker": "MutfakForm_backup.resx",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\MutfakForm_backup.resx",
+              "RelativeToolTip": "MutfakForm_backup.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2026-04-19T18:25:36.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "build_output.txt",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\build_output.txt",
+              "RelativeDocumentMoniker": "build_output.txt",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\build_output.txt",
+              "RelativeToolTip": "build_output.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-12T14:11:55.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T12:44:51.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "C:\\Users\\LENOVO\\Desktop\\RestaurantOtomasyon\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-10T01:44:05.054Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
